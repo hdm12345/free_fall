@@ -1,0 +1,10 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Free_Fall
+message: Free Fall code for Git Course TU Delft
+type: software
+authors:
+  - given-names: Timone
+  - given-names: Hannkea
